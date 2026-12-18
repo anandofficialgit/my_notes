@@ -1,1 +1,1 @@
-1. Creating the my notes app.
+1. Creating the my notes app..
